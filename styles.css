@@ -4,7 +4,7 @@ body {
     justify-content: center;
     align-items: center;
     height: 700px;
-    background-image: url("/Trial/Passenger Counter/images/bg.webp");
+    background-image: url("/images/bg.webp");
     background-size: cover;
     font-family: "Press Start 2P", system-ui;
     font-weight: 400;
@@ -62,4 +62,5 @@ button:hover {
     height: 50px;
     background-color: tomato;
     color: palegoldenrod;
+
 }
