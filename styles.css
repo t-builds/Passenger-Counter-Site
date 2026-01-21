@@ -1,0 +1,65 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    background-image: url("/Trial/Passenger Counter/images/bg.webp");
+    background-size: cover;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: tomato;
+    text-shadow: 0px 0px 3px #3ab795;
+    font-size: larger;
+    font-weight: bold;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    font-family: inherit;
+    font-weight: bolder;
+    height: 50px;
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: 2px solid greenyellow;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.1);
+    transition: transform 0.2s;
+}
+
+#inc_btn {
+    text-shadow: 0px 0px 3px #ff0054;
+    background-color: #ff0054;
+    color: palegoldenrod;
+}
+
+#dec_btn {
+    text-shadow: 0px 0px 3px #3ab795;
+    height: 50px;
+    background-color: #3ab795;
+    color: #fefae0;
+}
+
+#save_txt {
+    color: lavender;
+    text-shadow: 0px 0px 3px black;
+}
+
+#save_btn {
+    text-shadow: 0px 0px 3px tomato;
+    height: 50px;
+    background-color: tomato;
+    color: palegoldenrod;
+}
